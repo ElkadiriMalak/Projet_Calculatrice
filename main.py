@@ -5,3 +5,6 @@ print("Soustraction :", a - b)
 print("Multiplication :", a*b)
 print("Division :", a/b)
 print("test:")
+# Modification par Etudiant B2
+print("Modulo :", a % b)
+print("Puissance :", a ** b)
